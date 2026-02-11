@@ -1,0 +1,319 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.header{
+    min-height: 25vh;
+    background-image:url(elauto.jpg);
+    background-size: cover;
+    background-position-y: -369px;
+    background-attachment: fixed;
+    
+}
+h1{
+    text-align: center;
+    color: white;
+    background-color: #808080ad;
+    padding: 8px;
+}
+.main{
+    min-height: 70vh;
+    background-color: #331c0f;
+    width: 100%;
+    padding: 1px;
+}
+nav{
+    text-align: center;
+    background-color: black;
+    padding: 15px 0px;
+}
+a{
+    background-color: antiquewhite;
+    padding: 8px;
+    border-radius: 15px;
+    margin: 7px;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+.a:hover{
+    background-color: black;
+    color: white;
+}
+.contenedorprin{
+    width: 80%;
+    margin: auto;
+    min-height: 65vh;
+    background-color: #593920;
+    padding: 1px;
+    
+}
+
+.caja1{
+    width: 250px;
+    height: 200px;
+    background-color: #c59451;
+    border: solid black 1px;
+    margin: 40px;
+    display: inline-block;
+    padding: 5px;
+    vertical-align: top;
+}
+h2{
+    font-size: 17px;
+    margin: 5px;
+    padding: 1px;
+    text-align: center;
+}
+h3{
+    font-size: 13px;
+    margin: 0px;
+    padding: 1px;
+    text-align: justify;
+    text-align: center;
+}
+.foto1{
+    width: 250px;
+    height: 200px;
+    margin-top: 40px;
+    object-fit: cover;
+}
+.seccionprincipal{
+    width: fit-content;
+    margin: auto;
+    padding: 1px;
+}
+.seccionlarga{
+    width: fit-content;
+    margin: auto;
+}
+.secciondeauspi{
+    width: fit-content;
+    margin: auto;
+}
+.cajadeauspi{
+    width: 100px;
+    height: 70px;
+    background-color: aqua;
+    display: inline-block;
+    margin: 15px;
+
+}
+.foto3{
+    width: 100px;
+    height: 70px;
+}
+
+.caja2{
+    width: 800px;
+    height: 100px;
+    background-color: #c59451;
+    margin: 40px;
+    border: solid black 1px;
+    padding: 5px;
+}
+.seccionde2{
+    width: fit-content;
+    margin: auto;
+}
+.caja3{
+    width: 350px;
+    height: 300px;
+    background-color: #c59451;
+    margin: 40px;
+    display: inline-block;
+}
+.foto2{
+    width: 300px;
+    height: 250px;
+    margin: 25px;
+}
+.videito{
+    width: 350px;
+    height: 300px; 
+}
+.footer{
+    min-height: 10vh;
+    background-color: #593920;
+    width: 100%;
+}
+.seccionfooter{
+    width: fit-content;
+    margin: auto;
+    padding: 1px;
+}
+.caja4{
+    width: 370px;
+    height: 20px;
+    background-color: #c59451;
+    border: solid black 1px;
+    margin: 10px;
+    display: inline-block;
+}
+
+
+@media screen and (max-width: 599px) {
+
+  .header{
+    min-height: 20vh;
+    background-attachment: scroll;
+    background-position-y: center;
+  }
+
+  h1{
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .main{
+    min-height: auto;
+    padding: 10px;
+  }
+
+  .contenedorprinf{
+    width: 95%;
+    min-height: auto;
+    padding: 10px;
+  }
+
+  nav{
+    padding: 10px 0px;
+  }
+  nav a{
+    display: block;
+    margin: 8px auto;
+    width: fit-content;
+    font-size: 18px;
+  }
+
+  .seccionprincipal,
+  .seccionlarga,
+  .secciondeauspi,
+  .seccionde2,
+  .seccionfooter{
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .caja1,
+  .caja2,
+  .caja3,
+  .caja4{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .foto1,
+  .foto2,
+  .foto3,
+  .videito{
+    width: 100%;
+    height: auto;
+  }
+
+  .cajadeauspi{
+    display: inline-block;
+    width: 45%;
+    height: auto;
+    margin: 8px;
+  }
+
+  .footer{
+    min-height: auto;
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+
+@media screen and (max-width: 1023px) {
+
+  .header{
+    min-height: 25vh;
+    background-attachment: scroll; 
+    background-position-y: center;
+  }
+
+  h1{
+    font-size: 22px;
+    padding: 10px;
+  }
+
+  .main{
+    min-height: auto;
+    padding: 10px;
+  }
+
+  .contenedorprinf{
+    width: 90%;
+    min-height: auto;
+    padding: 10px;
+  }
+
+  nav a{
+    display: inline-block;
+    margin: 8px;
+    font-size: 19px;
+  }
+
+  .caja1{
+    width: 45%;
+    height: auto;
+    display: inline-block;
+    margin: 15px;
+    vertical-align: top;
+  }
+
+  .caja2{
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .caja3{
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+  }
+
+  .caja4{
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+  }
+
+  .foto1,
+  .foto2,
+  .videito{
+    width: 100%;
+    height: auto;
+  }
+
+  .cajadeauspi{
+    width: 120px;
+    height: auto;
+    display: inline-block;
+    margin: 10px;
+  }
+
+  .foto3{
+    width: 100%;
+    height: auto;
+  }
+
+  .footer{
+    min-height: auto;
+    width: 100%;
+    padding: 10px;
+  }
+}
